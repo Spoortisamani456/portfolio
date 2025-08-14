@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js" integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s" crossorigin="anonymous"></script>
+<!-- Link to Font Awesome for icons -->
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/bootstrap-icons.css" integrity="sha384-b6lVK+yci+bfDmaY1u0zE8YYJt0TZxLEAFyYSLHId4xoVvsrQu3INevFKo+Xir8e" crossorigin="anonymous">
+</head>
+<body>
+    <!-- //this is a navbar-section -->
+    <div>
+    <nav class="navbar navbar-expand-lg navbar-light nav-background">
+  <a class="navbar-brand" href="#">
+  <img class="nav-image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOM1Au1Eff7rlrPiZ-x1--4nMPe8L-S2NXypsXGJACqfuPWU2l_qC0ux4&s">
+  </a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+    <div class="navbar-nav ml-auto">
+      <a class="nav-link active" href="#main-section-id">About Me <span class="sr-only">(current)</span></a>
+      <a class="nav-link" href="#skills-section-id">Skills</a>
+      <a class="nav-link" href="#project-section-id">Projects</a>
+      <a class="nav-link" href="#contact-section-id">Contact Me</a>
+      
+    </div>
+  </div>
+</nav>
+</div>
+    <div id="main-section-id">
+	<div class=" main-section-background d-flex flex flex-column justify-content-center w-100">
+        <div class="text-center">
+			<h1 class="main-heading">Spoorti Shital<span> Samani</span></h1>
+			<p class="main-section-paragraph">i am a BCA Second Year Student</p>
+			<!--button types <span class="spinner-grow spinner-grow-sm">  <span class="spinner-border spinner-border-sm"-->
+			<button class="btn btn-outline-primary about-us-button" ><span class="spinner-grow spinner-grow-sm"></span>  about me</button>
+                <!--groups buttons -->
+                <div class="btn-groups m-3">
+                    <button class="btn btn-outline-success about-us-button " ><span class="spinner-grow spinner-grow-sm"></span>Projects</button>
+                    <button class="btn btn-outline-danger about-us-button "  onclick="display('About-section-id')"><span class="spinner-grow spinner-grow-sm"></span> contact us</button>
+                </div>
+        </div>
+    </div>
+</div>
+<div id="About-section-id">
+	<div class="about-section w-100">
+		<div class= "container">
+			<div class="row">
+				<div class="col-12 col-md-6 order-1 order-md-1">
+				<!--image-shapes "rounded","rounded-circle","img-thumbnail"-->
+				<img src="https://i.pinimg.com/736x/93/89/eb/9389eb5010cfd2bbdf756071db9b94fc.jpg" class="profile-design w-100 m-10">
+				</div>
+
+				<div class="about-section-intro col-12 col-md-6 order-2 order-md-2">
+					<div class="text-center">
+						<h1 style = "color: white ; font-family: Roboto; font-size:55px;" >About me</h1>
+						<h3 style = "color: white ; font-family: Roboto; font-size:35px;">give role<span>& give role</span></h3>
+						<p style = "color: #fcfc ; font-family: Roboto; font-size:18px;"> this is spoorti shital samani previous i am styding BCA first year in athani now i am studying BCA second year in athani 
+ 						</p>
+						<button class="about-section-button">Let's Talk</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!---Skill Section--->
+
+
+<div class="skills-section pt-5 pb-5" id="skills-section-id">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-12">
+                    <h1 class="skills-section-sub-heading mb-3">skills :</h1>
+                </div>
+
+							<!---Sikll name --->
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEc9A_S6BPxCDRp5WjMFEfXrpCu1ya2OO-Lw&s" class="skills-card-image" />
+							<h1 class="skills-card-title">HTML</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="https://cdn-icons-png.flaticon.com/512/5968/5968242.png" class="skills-card-image" />
+							<h1 class="skills-card-title">CSS</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="https://ncarb.github.io/bootstrap/assets/img/bootstrap-stack.png" class="skills-card-image" />
+							<h1 class="skills-card-title">Boostrap</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/2048px-Unofficial_JavaScript_logo_2.svg.png" class="skills-card-image" />
+							<h1 class="skills-card-title">JS</h1>
+						</div>
+					</div>
+            </div>
+        </div>
+<!---Certipication Section--->
+
+
+<div class="skills-section pt-5 pb-5">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-12">
+                    <h1 class="skills-section-sub-heading mb-3">Certifications :</h1>
+                </div>
+
+							<!---Sikll name --->
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwBUpfScWr35NbLIqnPbk3YywtyMPdGxGzMkoyZSm6qQl_5Oj2caacJD5jOc6eQCNXye9y&s" class="skills-card-image" />
+							<h1 class="skills-card-title">frontend</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="https://t4.ftcdn.net/jpg/08/97/41/51/240_F_897415198_4Lgy7C7RAdCu6FDtlNFTs8hTr0kcgiOJ.jpg" class="skills-card-image" />
+							<h1 class="skills-card-title">Python</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzpblO0zj7pHoVYJWCi_LiSYkOmuTHD6EDq_FpHjC11MhQZCN9OeFq36GF7QRCuD78mLmR&s" class="skills-card-image" />
+							<h1 class="skills-card-title">Java</h1>
+						</div>
+					</div>
+
+					<div class="col-6 col-md-3">
+						<div class="shadow skills-card text-center mb-3">
+							<img src="data:image/jpeg;base64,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" class="skills-card-image" />
+							<h1 class="skills-card-title">C language</h1>
+						</div>
+					</div>
+            </div>
+        </div>
+<div class="container" id="project-section-id">
+            <div class="row">
+
+                <div class="col-12">
+                    <h1 class="project-section-sub-heading">Projects :</h1>
+                </div>
+
+                 <div class="col-6 col-md-3">
+                    <div class=" shadow  projects-card text-center mb-3">
+                        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFwAAABcCAMAAADUMSJqAAAAzFBMVEVYCkb+mwD/ngD/oABUAEf/owD///9PAEhyKDdUA0efUTCiVit9OTlJAEjKdB5eFj/4lgtSAD5NADlUAEJDAERHAEHy7vKii5xAACpBAEBJAD5OAEJ7MzPEcSLsjhT/nxXfhBasXi1hFzy7aSRpJDW2ZClbDj6MRC+FPTBiGjnXfx+WTC5sIzo+AEaPRjl4MDizna5dIU1iK1J8V3KKbIJKADFsP16DYXlUEkHk3uI2ABulk5+8r7jGvMLZyNcnAACuo6mTeowuAAvDr8DKTSm5AAACQ0lEQVRoge2W/3OaMBiH+ZrIOpQETLRSwFq0td0GQlUUOpn///+0BGh1u+1uB/rT8pyn+RznkzfJKyhJAoFAIBAIBAJBezToDG/HJmyS6Yxvx46pXUQ9ce8837eC6T3Xw97Ms3zfC3vQ6OyGD4GqyAxFlcMhnPebpPh3867FDxdyJatQAtdSPqJiPcBudT+q8hnKr8l66lK7Mbcaz6ngs6QEky6Fz+oNtpb94LQdMkt+FfXn9odqDHyuUPsD04Ruswg5eHFM58Wr7IHTWq4t9GrxX3h9sFdvuIf4RkNUzaXet5bDkJenuvWxmUuelGndInBaXfvael9gnwusQS2AN7x0/Vs9lfa5kn9q3Y1mI5fO5T1DyP+w50Iu5P+F/Kr3lgvJ4ZTrvOZZpj3yu7vfrMN4qqZy2z9F556u6M/v358sdVUP30s1Z+zactjaLWnoZtozP+JwEbqnZLrhooObAaH216TBi/yl+x1sX8NaY0fxJew2shFiIsRrZcPqDa1AguthlzlwQuOUIul1s0+wHVPKbJSuY7ChKUYrSrft7SgFGSAk2+3JnqQSyYtslxWHty3IcpCuQJER3L7wIv9OUgwQOaTFGyVpCWKSb0YrsPmRRVG2ewUl6iAfkXQLYnCgNIlISUsjjjKyBckoi/JsNLqA3M5JGdEVOJTF9phSUMnzNdjnALVudVRucLS2jwjTt3yNk6IoUVkUCTrGmG5Yztcd2oU1B+tBdmgYs08bswZEfFS/bHzNH5NAIBAIBAKB4B/4CTCUPpmHGfA1AAAAAElFTkSuQmCC" class="project-card-image" />
+                        <h1 class="project-custom-font">Meesho </h1>
+                    </div>  
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class=" shadow  projects-card text-center mb-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTpVmDzsYUFtQ-BrKPIKab76Z9a2jneQnvp3FzJ-gQPRre6JyJG54bbgtiVvzJq8vRNVoe&s" class="project-card-image" />
+                        <h1 class="project-custom-font">Music</h1>
+                    </div>
+                    
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class=" shadow  projects-card text-center mb-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXYBIGnKzqgkufrAobPrY5ejmcfTaakT3pbmIL7G4xqNxyIXHC6GFI1g&s" class="project-card-image" />
+                        <h1 class="project-custom-font">Amazon </h1>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <div class=" shadow  projects-card text-center mb-3">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTprk1i0fkOyowmsRqYbo-WJ-WoUWaSyC6Pve3wmrDEnrsCFNtLYKZOd5DnOvrSLOOQVdqpbA&s " class="project-card-image" />
+                        <h1 class="project-custom-font">iphone</h1>
+                    </div>
+                </div>
+
+              
+            </div>
+
+        </div>    
+    </div>
+         
+</div>
+
+</div>
+</div>
+</div>
+<!----Contact section--->
+
+<div id="contact-section-id">
+<div class="contact-page">
+	<div class=" contact-section w-100 d-flex flex-column justify-content-center ">
+    <div class="text-center m-2">
+        <button class="contact-button"><a class="nav-link" href="#About-section-id">see more</a>  </button>
+    </div>
+  
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-6 order-1 order-md-1">
+                    <h1 class="contact-section-heading">contact me</h1>
+                    <p class="contact-para"><i class="bi bi-telegram icons"></i>  spoortisamani@gmail.com</p>
+                    <p class ="contact-para"><i class="bi bi-telephone-forward-fill icons"></i>  7022550108</p>
+                    <div >
+                        <a href="https://www.linkedin.com/in/spoorti-samani-872699326?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="bi bi-linkedin icons p-3"></i></a>
+                         <a href="https://www.instagram.com/spoo_jain_1008?igsh=MW10ZnA5MXQwMndqZQ=="><i class="bi bi-instagram icons p-3"></i></a>
+                        <a href="https://github.com/Spoortisamani456"><i class="bi bi-github icons p-3"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 order-2 order-md-2 ">
+                   
+                   <input class = "footerName" placeholder = "Your Name" type = "text"/>
+                   <br/>
+                   <input class = "footerName" placeholder = "Your Email" type = "email"/>
+                   <br/>
+                   <textarea class = "footerName" rows="5", cols="25"></textarea>
+                   <br/>
+                   <button onclick=alert()><a href="#" onclick="alert('Successfully submitted!'); return false;">Submit</a>
+</button>
+
+                   
+               </div>
+              </div>
+        </div> 
+  </div>    
+
+
+</div>
+</div>
+<!----straight line---->
+
+<hr class="line"/>
+
+
+<!-----copy Rights --->
+
+<p style="  text-align:center; color: #5a7184; margin-bottom:10px;"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-c-circle" viewBox="0 0 16 16">
+  <path d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8Zm15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0ZM8.146 4.992c-1.212 0-1.927.92-1.927 2.502v1.06c0 1.571.703 2.462 1.927 2.462.979 0 1.641-.586 1.729-1.418h1.295v.093c-.1 1.448-1.354 2.467-3.03 2.467-2.091 0-3.269-1.336-3.269-3.603V7.482c0-2.261 1.201-3.638 3.27-3.638 1.681 0 2.935 1.054 3.029 2.572v.088H9.875c-.088-.879-.768-1.512-1.729-1.512Z"/>
+</svg> 2025 by Spoorti Shital Samani created with bootsrap</p>
+
+
+
+
+
+
+
+		
+	</body>
+</html>
+</body>
+</html>
